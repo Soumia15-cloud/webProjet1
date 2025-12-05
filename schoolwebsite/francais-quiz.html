@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Quiz de Sciences pour Lycéens</title>
+    <style>
+        body {
+          
+            background:rgb(240, 246, 251);
+            color: #333;
+            margin: 0;
+            padding: 20px;
+        }
+
+        .container {
+            width: 90%;
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 15px;
+           
+        }
+            
+
+.header {
+    min-height: 100vh;
+    width: 100%;
+    background-image: linear-gradient(rgba(83, 69, 111, 0.638)),url(bg3.png);
+    background-position: center;
+    background-size: cover;
+    position: relative;
+
+}
+nav {
+    display: flex;
+    padding: 2% 6%;
+    justify-content: space-between;
+    align-items: center;
+}
+nav img {
+    width: 250px;
+    
+}
+.nav-links {
+    flex: 1;
+    text-align: right;
+}
+.nav-links ul li{
+    list-style: none;
+    display: inline-block;
+    padding: 8px 12px;
+    position: relative;
+}
+.nav-links ul li a {
+    color:  #401d4c ;          
+    text-decoration: none;
+    font-size: 20px;
+}
+.nav-links ul li::after{
+    content: '';
+    width: 0%;
+    height: 2px;
+    background: #6936f4;
+    color: #fff;
+    display: block;
+    margin: auto;
+    transition: 0.5s;
+}
+
+.nav-links ul li:hover::after{
+    width: 100%;
+}
+       .card{
+            display: flex;
+            overflow-x: auto;
+            gap: 20px;
+            padding: 20px 10px;
+            margin-bottom: 30px;
+       }
+        .quiz-section {
+           background-color:white;
+            border-radius: 8px;
+            padding: 20px;
+            width: 500px;
+            line-height: 1,6px;
+            margin-bottom: 20px;
+            box-shadow: 6px 7px 3px  rgba(123, 70, 122, 0.332);
+            text-align: left;
+            color: rgb(8, 8, 8);
+            min-width: 300px;
+            max-width: 350px;
+            flex-shrink: 0;
+            transition: transform 0.3s, box-shadow 0.3s;
+        }
+        h2 {
+            position: relative;
+            text-align: center;
+            padding: 15px 20px 15px 60px;
+            background: #d7c9d48a;
+            border-radius: 10px;
+            color: #72416ddd;
+            margin: 25px 0;
+            font-size: 1.7em;
+}
+        .question {
+            margin-bottom: 15px;
+            font-weight: bold;
+            margin-bottom: 10px;
+        }
+        .options {
+            list-style-type: none;
+            padding-left: 0;
+        }
+        .option {
+            padding: 8px;
+            margin: 5px 0;
+            background-color: #d2bdced4;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+        .option:hover {
+            background-color: #b680bf;
+        }
+        .correct {
+            background-color: #a3e4a3
+        }
+        
+        .incorrect {
+            background-color: #f4b4b4 ;
+        }
+        .result {
+            margin-top: 10px;
+            font-weight: bold;
+        }
+         @media (max-width: 768px) {
+            .service-card {
+                flex-direction: column; 
+                align-items: flex-start;
+            }
+
+            .service-card img {
+                width: 50%; 
+                margin: 0 0 10px 0; /
+            }
+
+            .service-text {
+                width: 100%;
+            }
+        }
+    </style>
+</head>
+<body>
+
+        <header>
+        <div class="container">
+           <nav>
+              <a href="index.html"><img src="logo1--.png"></a>
+            <div class="nav-links">
+                
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="#">Cour</a></li>
+                    <li><a href="quiz.html">Quiz</a></li>
+                    <li><a href="#">Exam</a></li>
+                </ul>
+            </div>
+        </nav>
+               
+            </div>
+        </div>
+    </header>
+             <h2>Français</h2>
+    <div class="card">
+     <div class="quiz-section">
+        <div class="question"><b>1. Quel est le but d’un texte argumentatif ?</b></div>
+            <ul class="options">
+                <li class="option" data-correct="false">Informe</li>
+                    <li class="option" data-correct="true">Convaincre ou persuader</li>
+                    <li class="option" data-correct="false">Raconter</li>
+                </ul>
+                <div class="result"></div>
+    </div>
+    <div class="quiz-section">
+            <div class="question"><b>2. Quel type de discours utilise “je”, “tu”, “nous” ?</b></div>
+                <ul class="options">
+                    <li class="option" data-correct="false">discours indirect</li>
+                    <li class="option" data-correct="false"> discours descriptif</li>
+                    <li class="option" data-correct="true">discours direct</li>
+                </ul>
+        <div class="result"></div>
+    </div>
+        <div class="quiz-section">
+            <div class="question"><b>3.Quelle est la figure de style : “La ville s’éveille sous un manteau blanc” ?</b></div>
+                <ul class="options">
+                    <li class="option" data-correct="true">Métaphore</li>
+                    <li class="option" data-correct="false"> Personnification</li>
+                    <li class="option" data-correct="false">Hyperbole</li>
+                </ul>
+                    <div class="result"></div>
+         </div>
+    </div>
+    <script>
+    document.querySelectorAll('.option').forEach(option => {
+        option.addEventListener('click', function() {
+            const quizSection = this.closest('.quiz-section');
+            const resultDiv = quizSection.querySelector('.result');
+            const correct = this.getAttribute('data-correct') === 'true';
+            quizSection.querySelectorAll('.option').forEach(opt => {
+                opt.classList.remove('correct', 'incorrect');
+            });
+            this.classList.add(correct ? 'correct' : 'incorrect');
+            resultDiv.textContent = correct ? ' Correct !' : ' Incorrect !';
+            resultDiv.style.color = correct ? 'green' : 'red';
+        });
+    });
+</script>
+</body>
+</html> 

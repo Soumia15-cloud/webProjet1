@@ -1,0 +1,140 @@
+/* debut de header */
+*{
+    margin: 0;
+    padding: 0;
+    font-family: "Poppins", sans-serif;
+}
+.header {
+    min-height: 100px;
+    width: 100%;
+    background-position: center;
+    background-size: cover;
+    position: relative;
+
+}
+
+
+nav {
+    display: flex;
+    padding: 2% 6%;
+    justify-content: space-between;
+    align-items: center;
+}
+nav img {
+    width: 250px;
+    
+}
+.nav-links {
+    flex: 1;
+    text-align: right;
+}
+.nav-links ul li{
+    
+    list-style: none;
+    display: inline-block;
+    padding: 8px 12px;
+    position: relative;
+}
+.nav-links ul li a {
+    color: #3400b6;
+    text-decoration: none;
+    font-size: 15px;
+}
+.nav-links ul li::after{
+    content: '';
+    width: 0%;
+    height: 2px;
+    background: #6936f4;
+    color: #ffffff;
+    display: block;
+    margin: auto;
+    transition: 0.5s;
+}
+
+.nav-links ul li:hover::after{
+    width: 100%;
+}
+/*  fin du header */
+
+/* main starts here */
+body{
+    background-color: rgb(240, 246, 251);
+}
+
+
+.box {
+    max-width: 850px;
+    margin: auto;
+    background: white;
+    padding: 25px;
+    border-radius: 12px;
+    box-shadow: 0 0 18px rgba(128,0,255,0.25);
+}
+h1 {
+    color:#5b21b6; 
+    text-align:center; 
+}
+h2 { 
+    color:#4c1d95; 
+    margin-top:25px; 
+}
+ul { 
+    margin-left:20px; 
+}
+code { 
+    background:#eee; 
+    padding:2px 6px; 
+    border-radius:6px; 
+}
+
+/* footer */
+
+footer{
+    margin-top: 50px;
+    padding-bottom: 5px;
+    display: flex;
+    height: auto;
+    width: 100%;
+    background-color: rgb(0, 0, 0);
+    color: white;
+    bottom: 0; 
+    z-index: 1000;  
+}
+
+.footer-container{
+    display: flex; /* Pour mettre les colone cote a cote */
+    justify-content: space-between; 
+    gap: 20px;
+    padding: 20px;
+    padding-left: 10%;
+}
+
+.footer-colone{
+  flex: 1; /* chaque colone prend le meme flex */
+  font-weight: bold;
+  padding-top: 10px;
+  padding-bottom: 20px;
+
+}
+.footer-colone p {
+    font-weight: lighter;
+    padding-top: 5px;
+    font-size: medium;
+    color: rgba(203, 198, 198, 0.873);
+}
+.footer-colone a{
+    text-decoration: none;
+    color: rgba(203, 198, 198, 0.873);
+    padding-top: 30px;
+
+}
+
+.copyright{
+    bottom: 0;
+    text-align: center;
+    color: #ccc;
+    padding: 10px 0;
+    font-size: 14px;
+}
+
+/* footer ends here*/

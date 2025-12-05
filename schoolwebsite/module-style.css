@@ -1,0 +1,206 @@
+*{
+    margin: 0;
+    padding: 0;
+    font-family: "Poppins", sans-serif;
+}
+.header {
+    min-height: 100px;
+    width: 100%;
+    background-position: center;
+    background-size: cover;
+    position: relative;
+
+}
+header::after {
+    content: "";
+    display: block;
+    height: 4px;
+    background: linear-gradient(90deg, #6a0dad, #9b4dff);
+}
+
+nav {
+    display: flex;
+    padding: 2% 6%;
+    justify-content: space-between;
+    align-items: center;
+}
+nav img {
+    width: 250px;
+    
+}
+.nav-links {
+    flex: 1;
+    text-align: right;
+}
+.nav-links ul li{
+    
+    list-style: none;
+    display: inline-block;
+    padding: 8px 12px;
+    position: relative;
+}
+.nav-links ul li a {
+    color: #3400b6;
+    text-decoration: none;
+    font-size: 20px;
+}
+.nav-links ul li::after{
+    content: '';
+    width: 0%;
+    height: 2px;
+    background: #6936f4;
+    color: #ffffff;
+    display: block;
+    margin: auto;
+    transition: 0.5s;
+}
+
+.nav-links ul li:hover::after{
+    width: 100%;
+}
+/*header ends here*/
+body{
+    background-color: rgb(240, 246, 251);
+}
+
+/* Titre */
+/* TITRE */
+main h1 {
+    text-align: center;
+    margin-top: 30px;
+    color: #4b0082;
+    font-size: 34px;
+}
+
+.subtitle {
+    text-align: center;
+    margin-top: -5px;
+    color: #7b3eff;
+}
+
+/* BLOCS */
+.box {
+    width: 85%;
+    max-width: 900px;
+    margin: 35px auto;
+    background: white;
+    padding: 25px;
+    border-radius: 15px;
+    box-shadow: 0 8px 25px rgba(106, 13, 173, 0.15);
+    border: 2px solid #e7d9ff;
+}
+
+.box h2 {
+    padding-top: 20px;
+    padding-bottom: 20px;
+    margin-bottom: 18px;
+    color: #5d0099;
+}
+
+.box i {
+    margin-right: 8px;
+}
+
+/* LISTE COURS & RESSOURCES */
+.list {
+    list-style: none;
+    padding: 0;
+}
+
+.list li {
+    margin-bottom: 15px;
+    font-size: 18px;
+}
+
+.list li a {
+    margin-left: 10px;
+    padding: 6px 10px;
+    background: #6a0dad;
+    color: white;
+    border-radius: 6px;
+    text-decoration: none;
+    font-size: 14px;
+}
+
+.list li a:hover {
+    background: #8b3dff;
+}
+
+
+/* VIDÉOS EN GRID */
+.videos-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 18px;
+}
+
+.video-card {
+    background: #faf6ff;
+    padding: 12px;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(155, 77, 255, 0.12);
+}
+
+.video-card iframe {
+    width: 100%;
+    height: 200px;
+    border: none;
+    border-radius: 10px;
+}
+
+
+
+
+
+
+/* footer */
+
+footer{
+    margin-top: 50px;
+    padding-bottom: 5px;
+    display: flex;
+    height: auto;
+    width: 100%;
+    background-color: rgb(0, 0, 0);
+    color: white;
+    bottom: 0; 
+    z-index: 1000;  
+}
+
+.footer-container{
+    display: flex; /* Pour mettre les colone cote a cote */
+    justify-content: space-between; 
+    gap: 20px;
+    padding: 20px;
+    padding-left: 10%;
+}
+
+.footer-colone{
+  flex: 1; /* chaque colone prend le meme flex */
+  font-weight: bold;
+  padding-top: 10px;
+  padding-bottom: 20px;
+
+}
+.footer-colone p {
+    font-weight: lighter;
+    padding-top: 5px;
+    font-size: medium;
+    color: rgba(203, 198, 198, 0.873);
+}
+.footer-colone a{
+    text-decoration: none;
+    color: rgba(203, 198, 198, 0.873);
+    padding-top: 30px;
+
+}
+
+.copyright{
+    bottom: 0;
+    text-align: center;
+    color: #ccc;
+    padding: 10px 0;
+    font-size: 14px;
+}
+
+/* footer ends here*/
